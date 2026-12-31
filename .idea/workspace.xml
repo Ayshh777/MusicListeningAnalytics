@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4d0d1276-b591-4380-b38f-9eb9da73ed48" name="Changes" comment="Anual commit" />
+    <list default="true" id="4d0d1276-b591-4380-b38f-9eb9da73ed48" name="Changes" comment="listen commit">
+      <change afterPath="$PROJECT_DIR$/main2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main1.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -34,61 +38,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0027430566151645" />
-      <entry key="MS500" value="1.319664527234695" />
-      <entry key="S2" value="2.3971798132750237" />
-      <entry key="S5" value="3.8979532506967085" />
-      <entry key="S10" value="5.050979536025141" />
-      <entry key="S30" value="6.22831096936965" />
-      <entry key="S60" value="6.671948790395142" />
-      <entry key="M2" value="8.754666389301011" />
-      <entry key="M5" value="21.53297752528489" />
-      <entry key="M10" value="35.93868423557208" />
-      <entry key="M15" value="43.45344164706082" />
-      <entry key="M30" value="52.959294706476115" />
-      <entry key="H1" value="58.623290691748245" />
-      <entry key="H2" value="61.71706570545095" />
-      <entry key="H4" value="63.33416368735006" />
-      <entry key="D1" value="64.71891268283" />
-      <entry key="W1" value="64.95975939129019" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000029252344" />
+      <entry key="S2" value="1.0472778405387817" />
+      <entry key="S5" value="2.2091578699353054" />
+      <entry key="S10" value="5.292134098900667" />
+      <entry key="S30" value="12.96520527480197" />
+      <entry key="S60" value="17.280309640754357" />
+      <entry key="M2" value="22.048235420112615" />
+      <entry key="M5" value="35.74622307809426" />
+      <entry key="M10" value="53.74020491027366" />
+      <entry key="M15" value="64.72242156683691" />
+      <entry key="M30" value="80.13740486979756" />
+      <entry key="H1" value="90.10386788182785" />
+      <entry key="H2" value="95.78730783124486" />
+      <entry key="H4" value="98.8243133308903" />
+      <entry key="D1" value="101.46080510607817" />
+      <entry key="W1" value="101.92272558912026" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.4377533112011329E-86" />
-      <entry key="S5" value="4.6033473961500443E-35" />
-      <entry key="S10" value="6.7848200029845626E-18" />
-      <entry key="S30" value="1.921452782432113E-6" />
-      <entry key="S60" value="0.00154422115956091" />
-      <entry key="M2" value="0.05006678342618432" />
-      <entry key="M5" value="0.44362570202506413" />
-      <entry key="M10" value="0.9368226341620611" />
-      <entry key="M15" value="1.2048077951666112" />
-      <entry key="M30" value="1.5513435790802919" />
-      <entry key="H1" value="1.761174750093356" />
-      <entry key="H2" value="1.876720433738739" />
-      <entry key="H4" value="1.9373613382836616" />
-      <entry key="D1" value="1.9894186731143066" />
-      <entry key="W1" value="1.9984848780016558" />
+      <entry key="MS100" value="0.8766057213160351" />
+      <entry key="MS500" value="0.974004268543241" />
+      <entry key="S2" value="0.9934367347173356" />
+      <entry key="S5" value="0.9973695065410157" />
+      <entry key="S10" value="0.9986838871940489" />
+      <entry key="S30" value="0.9995611033021045" />
+      <entry key="S60" value="0.9997951817281705" />
+      <entry key="M2" value="1.0047675266791318" />
+      <entry key="M5" value="1.1747263508922374" />
+      <entry key="M10" value="1.5879854320779063" />
+      <entry key="M15" value="1.8832036233092928" />
+      <entry key="M30" value="2.328252783173585" />
+      <entry key="H1" value="2.6296301184921913" />
+      <entry key="H2" value="2.8052731636084443" />
+      <entry key="H4" value="2.900125610361649" />
+      <entry key="D1" value="2.9829943277110242" />
+      <entry key="W1" value="2.9975616535880834" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9291474242017159" />
-      <entry key="MS500" value="1.3000246569495961" />
-      <entry key="S2" value="2.3866371789882064" />
-      <entry key="S5" value="3.8897552326615332" />
-      <entry key="S10" value="5.045261155835637" />
-      <entry key="S30" value="6.2258436663959085" />
-      <entry key="S60" value="6.672062525841088" />
-      <entry key="M2" value="8.802401433881249" />
-      <entry key="M5" value="21.97072368405667" />
-      <entry key="M10" value="36.86953982320995" />
-      <entry key="M15" value="44.65318475423531" />
-      <entry key="M30" value="54.507406788257484" />
-      <entry key="H1" value="60.382638773307" />
-      <entry key="H2" value="63.592814835993984" />
-      <entry key="H4" value="65.27102417595654" />
-      <entry key="D1" value="66.70824570771765" />
-      <entry key="W1" value="66.95823197977602" />
+      <entry key="MS100" value="0.8766057213160351" />
+      <entry key="MS500" value="0.9740076956704607" />
+      <entry key="S2" value="1.0814407003862856" />
+      <entry key="S5" value="2.4679325673959354" />
+      <entry key="S10" value="5.779813313760024" />
+      <entry key="S30" value="13.727273101201666" />
+      <entry key="S60" value="18.1452865766702" />
+      <entry key="M2" value="22.975558659485834" />
+      <entry key="M5" value="36.87996554808019" />
+      <entry key="M10" value="55.302407675988064" />
+      <entry key="M15" value="66.58643409148159" />
+      <entry key="M30" value="82.454699274869" />
+      <entry key="H1" value="92.72758635456212" />
+      <entry key="H2" value="98.58950285327812" />
+      <entry key="H4" value="101.72286731004858" />
+      <entry key="D1" value="104.44353279434813" />
+      <entry key="W1" value="104.92024903383172" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -109,14 +113,23 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/AWD/PycharmProjects/MusicListeningAnalytics",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "configurable.group.Jupyter Settings"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\AWD\PycharmProjects\MusicListeningAnalytics" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -151,7 +164,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798093656153</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="listen commit">
+      <option name="closed" value="true" />
+      <created>1798455269139</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1798455269139</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -160,7 +181,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial commit" />
     <MESSAGE value="Anual commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Anual commit" />
+    <MESSAGE value="listen commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="listen commit" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/MusicListeningAnalytics$main.coverage" NAME="main Coverage Results" MODIFIED="1796572984243" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
